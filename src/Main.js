@@ -43,11 +43,11 @@ const projects = [
     title: "Employee Portal",
     kicker: "Workplace operations",
     description:
-      "Nexus Employee Hub is a full-stack workspace where employees can manage tasks, view their calendar, and keep track of their time in one focused place.",
+      "Nexus Employee Hub is currently a under development. It's a full-stack workspace where employees can manage tasks, view their calendar, and keep track of their time in one focused place.",
     tags: ["React", "Supabase", "Full stack"],
     preview: "employee",
-    liveUrl: "https://employee-portal-server.vercel.app/",
-    url: "https://github.com/Etan31/Employee_portal",
+    liveUrl: "https://nexus-employee-portal.onrender.com/#/login",
+    url: "https://nexus-employee-portal.onrender.com/#/login",
     tone: "orange",
   },
   {
