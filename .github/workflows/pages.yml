@@ -29,9 +29,9 @@ jobs:
       - run: npm run build
         env:
           PUBLIC_URL: ${{ steps.pages.outputs.base_path }}
-          REACT_APP_SERVICE_ID: ${{ vars.REACT_APP_SERVICE_ID }}
-          REACT_APP_TEMPLATE_ID: ${{ vars.REACT_APP_TEMPLATE_ID }}
-          REACT_APP_PUBLIC_KEY: ${{ vars.REACT_APP_PUBLIC_KEY }}
+          REACT_APP_SERVICE_ID: ${{ secrets.REACT_APP_SERVICE_ID }}
+          REACT_APP_TEMPLATE_ID: ${{ secrets.REACT_APP_TEMPLATE_ID }}
+          REACT_APP_PUBLIC_KEY: ${{ secrets.REACT_APP_PUBLIC_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build
