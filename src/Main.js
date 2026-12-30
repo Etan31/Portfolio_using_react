@@ -35,7 +35,7 @@ const projects = [
       "A full-stack B2B template for barbershops: a polished customer-facing landing and booking experience backed by an admin dashboard. Built on the PERN stack and deployed on AWS Amplify.",
     tags: ["React", "Full stack", "Fly.io", "AWS Amplify", "Supabase"],
     preview: "casabarbero",
-    liveUrl: "https://barbero.tristanehron.xyz/",
+    liveUrl: "https://barbero.tristan-ehron.xyz/",
     url: "https://github.com/Etan31/templates_webpage",
     tone: "orange",
   },
